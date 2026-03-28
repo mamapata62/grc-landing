@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green River Cafe Corona California Restaurant</title>
+
+  <!-- Bootstrap + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --dark-green: #193d33ff;
+      --light-green: #259368ff;
+      --beige: #cecfcaff;
+    }
+
+    /* Navbar */
+    .navbar-custom {
+      background-color: var(--dark-green);
+    }
+
+    .navbar-custom .nav-link,
+    .navbar-custom .navbar-brand {
+      color: var(--beige) !important;
+    }
+
+    .navbar-custom .nav-link:hover {
+      color: var(--light-green) !important;
+    }
+
+    /* CTA Button */
+    .btn-custom {
+      background-color: var(--light-green);
+      color: #fff;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background-color: #1e7a56;
+    }
+
+    /* Mobile menu background */
+    .navbar-collapse {
+      background-color: var(--dark-green);
+    }
+
+    /* Divider */
+    hr {
+      border-color: rgba(255,255,255,0.2);
+    }
+
+    /* Info text */
+    .nav-info {
+      color: var(--beige);
+    }
+
+    /* Social icons */
+    .social-icons a {
+      color: var(--beige);
+      transition: 0.2s;
+    }
+
+    .social-icons a:hover {
+      color: var(--light-green);
+    }
+
+    .hero-section {
+  min-height: 80vh;
+  background: 
+    linear-gradient(rgba(25, 61, 51, 0.75), rgba(25, 61, 51, 0.75)),
+    url(images/green_river_cafe_corona.webp) center/cover no-repeat;
+  color: #cecfcaff;
+  padding: 60px 0;
+}
+
+/* Mobile spacing tweak */
+@media (max-width: 768px) {
+  .hero-section {
+    text-align: center;
+    padding: 80px 20px;
+  }
+}
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-custom shadow-sm">
+  <div class="container">
+
+    <!-- Logo -->
+      <li class="nav-item">
+          <a href="/" class="navbar-brand fw-bold fs-4 text-uppercase me-lg-5">GREEN RIVER CAFE</a>
+        </li>
+
+    <!-- Hamburger -->
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+      <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+    </button>
+
+    <!-- Nav -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+      <ul class="navbar-nav ms-auto w-100 align-items-lg-center gap-lg-4">
+
+        <!-- CTA -->
+        <li class="nav-item my-2 my-lg-0">
+          <a href="http://doordash.com/store/green-river-cafe-32625179/" class="btn btn-custom w-100 py-3 fw-semibold">
+            Order Online
+          </a>
+        </li>
+
+        <li><hr class="my-2"></li>
+
+        
+
+        <!-- Info -->
+        <li class="nav-item px-2 nav-info">
+          <div class="small">
+            <strong>Hours:</strong><br>
+            Tues–Thurs 7 AM – 4 PM<br>
+            Fri–Mon 7 AM – 8 PM
+          </div>
+        </li>
+
+        <li class="nav-item px-2 mt-3 nav-info">
+          <div class="small">
+            <strong>Location:</strong><br>
+            4714 Green River Road<br>
+            Corona, CA 92878
+          </div>
+        </li>
+
+        <!-- Social -->
+        <li class="nav-item mt-4 px-2 social-icons">
+          <div class="d-flex gap-3 fs-4">
+            <a href="https://www.facebook.com/greenrivercafe/"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/greenrivercafe/"><i class="bi bi-instagram"></i></a>
+            <a href="https://maps.app.goo.gl/Nt7wyhM9HQ2Ef3w38"><i class="bi bi-google"></i></a>
+            <a href="https://www.yelp.com/biz/green-river-cafe-corona"><i class="bi bi-yelp"></i></a>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section d-flex align-items-center text-center text-lg-start">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Text Content -->
+      <div class="col-lg-6 text-light">
+        <h1 class="display-4 fw-bold mb-3">
+          Fresh. Local. Delicious.
+        </h1>
+        <p class="lead mb-4">
+          Serving Corona, CA with quality ingredients and bold flavors. Order online or visit us today.
+        </p>
+
+<!-- Primary CTA -->
+  <a href="http://doordash.com/store/green-river-cafe-32625179/" class="btn btn-custom btn-lg px-4 py-3">
+    Order Online
+  </a>
+
+  <!-- Google Maps -->
+  <a href="https://www.google.com/maps?q=4714+Green+River+Road+Corona+CA+92878" 
+     target="_blank"
+     class="btn btn-outline-light btn-lg px-4 py-3">
+    <i class="bi bi-geo-alt-fill me-2"></i>
+    Google Maps
+  </a>
+
+  <!-- Apple Maps -->
+  <a href="http://maps.apple.com/?address=4714+Green+River+Road+Corona+CA+92878" 
+     target="_blank"
+     class="btn btn-outline-light btn-lg px-4 py-3">
+    <i class="bi bi-apple me-2"></i>
+    Apple Maps
+  </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
